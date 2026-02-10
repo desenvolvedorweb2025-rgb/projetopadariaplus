@@ -1,0 +1,60 @@
+body{
+    margin: 0px;
+    background-color: lch(79.19% 15.36 83.2);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.secao{
+    width: 700px;
+    margin: auto;
+    text-align: center;
+}
+.logotipo{
+    width: 200px;
+}
+a{
+    margin: 0;
+    color: rgb(112, 60, 60);
+    text-decoration: none;
+}
+h1{
+    font-size: 28px;
+    padding-top:30px;
+    margin-top: 30px;
+    border-top: 1px solid #de8e37;
+
+}
+h2 {
+    font-weight: normal;
+    color: #de8e37;
+    margin-top: 30px;
+}
+.banner{
+    width: 700px;
+}
+.secao-destaque{
+    background-color:#de8e37;
+    color: #ffffff;
+    padding-top:15px;
+    padding-bottom:15px;
+}
+
+.secao-destaque h3{
+font-size: 24px;
+}
+.secao-destaque h4{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.secao-destaque p{
+    width: 500px;
+    margin: auto;
+    margin-bottom: 5px;
+    line-height: 30px;
+}
+.secao-destaque img{
+    width: 400px;
+}
+span{
+    font-weight: bold;
+}
